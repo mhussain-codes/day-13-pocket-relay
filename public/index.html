@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta id="robots-meta" name="robots" content="index,follow">
-<title>NoteWala — Phone se laptop, jhatpat. Send text &amp; links, no account</title>
-<meta name="description" content="NoteWala passes text and links between your phone and laptop with one private temporary link. Scan the QR, paste the note, tap Copy on the other side. No account, no app, no login.">
-<link rel="canonical" href="https://notewala.vercel.app/">
+<title>CopyPaste Chat — Copy karo, paste karo, login nahi. Send text &amp; links, no account</title>
+<meta name="description" content="CopyPaste Chat passes text and links between your phone and laptop with one private temporary link. Scan the QR, paste the note, tap Copy on the other side. No account, no app, no login.">
+<link rel="canonical" href="https://copypastechat.vercel.app/">
 <meta name="theme-color" content="#fff6e5">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="NoteWala">
-<meta property="og:title" content="NoteWala — Phone se laptop, jhatpat">
+<meta property="og:site_name" content="CopyPaste Chat">
+<meta property="og:title" content="CopyPaste Chat — Copy karo, paste karo, login nahi">
 <meta property="og:description" content="One private link. Scan, paste, copy. Text and links between phone and laptop, no account and no app.">
-<meta property="og:url" content="https://notewala.vercel.app/">
+<meta property="og:url" content="https://copypastechat.vercel.app/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="NoteWala — Phone se laptop, jhatpat">
+<meta name="twitter:title" content="CopyPaste Chat — Copy karo, paste karo, login nahi">
 <meta name="twitter:description" content="One private link. Scan, paste, copy. No account, no app.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='8' width='44' height='48' rx='6' fill='%23fffdf4' stroke='%231d1a14' stroke-width='4'/%3E%3Cpath d='M50 8v14H36z' fill='%23ffb703' stroke='%231d1a14' stroke-width='4'/%3E%3Ccircle cx='24' cy='34' r='3.4' fill='%231d1a14'/%3E%3Ccircle cx='38' cy='34' r='3.4' fill='%231d1a14'/%3E%3Cpath d='M22 44q9 7 18 0' fill='none' stroke='%23e4572e' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,12 +22,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Grotesk:wght@400;500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebApplication","name":"NoteWala","url":"https://notewala.vercel.app/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Send text and links between a phone and a laptop with one private temporary link. No account, no app, no login."},
+{"@type":"WebApplication","name":"CopyPaste Chat","url":"https://copypastechat.vercel.app/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Send text and links between a phone and a laptop with one private temporary link. No account, no app, no login."},
 {"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"How do I send text from my phone to my laptop?","acceptedAnswer":{"@type":"Answer","text":"Open NoteWala, tap the big button to make a private link, scan the QR code with your phone, paste the text, then tap Copy on the laptop. No account or app is needed."}},
-{"@type":"Question","name":"Is NoteWala private?","acceptedAnswer":{"@type":"Answer","text":"The link works like a key: anyone who has it can read and add messages, so share it only with your own devices. Messages are encrypted on the server disk, not end-to-end encrypted. Never send passwords or payment details."}},
-{"@type":"Question","name":"When does the link expire?","acceptedAnswer":{"@type":"Answer","text":"A NoteWala link expires after 30 days without a new message. Every new message restarts the 30-day clock."}},
-{"@type":"Question","name":"Do I need an account or an app?","acceptedAnswer":{"@type":"Answer","text":"No. NoteWala runs in the browser on phone and laptop. There is no sign-up, no login and nothing to install."}}
+{"@type":"Question","name":"How do I send text from my phone to my laptop?","acceptedAnswer":{"@type":"Answer","text":"Open CopyPaste Chat, tap the big button to make a private link, scan the QR code with your phone, paste the text, then tap Copy on the laptop. No account or app is needed."}},
+{"@type":"Question","name":"Is CopyPaste Chat private?","acceptedAnswer":{"@type":"Answer","text":"The link works like a key: anyone who has it can read and add messages, so share it only with your own devices. Messages are encrypted on the server disk, not end-to-end encrypted. Never send passwords or payment details."}},
+{"@type":"Question","name":"When does the link expire?","acceptedAnswer":{"@type":"Answer","text":"A CopyPaste Chat link expires after 30 days without a new message. Every new message restarts the 30-day clock."}},
+{"@type":"Question","name":"Do I need an account or an app?","acceptedAnswer":{"@type":"Answer","text":"No. CopyPaste Chat runs in the browser on phone and laptop. There is no sign-up, no login and nothing to install."}}
 ]}]}
 </script>
 <style>
@@ -315,11 +315,11 @@ html{scroll-behavior:auto}
 </head>
 <body>
 <header><div class="wrap bar">
-<a class="brand" href="/" id="brand-home" aria-label="NoteWala home">
-<svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="44" height="48" rx="6" fill="#fffdf4" stroke="#1d1a14" stroke-width="4"/><path d="M50 8v14H36z" fill="#ffb703" stroke="#1d1a14" stroke-width="4"/><circle cx="24" cy="34" r="3.4" fill="#1d1a14"/><circle cx="38" cy="34" r="3.4" fill="#1d1a14"/><path d="M22 44q9 7 18 0" fill="none" stroke="#e4572e" stroke-width="4" stroke-linecap="round"/></svg>
-<span class="wordmark">Note<em>Wala</em></span>
+<a class="brand" href="/" id="brand-home" aria-label="CopyPaste Chat home">
+<svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="6" width="38" height="44" rx="6" fill="#ffb703" stroke="#1d1a14" stroke-width="4" transform="rotate(9 37 28)"/><rect x="7" y="14" width="40" height="46" rx="6" fill="#fffdf4" stroke="#1d1a14" stroke-width="4" transform="rotate(-5 27 37)"/><circle cx="21" cy="34" r="3.2" fill="#1d1a14"/><circle cx="35" cy="34" r="3.2" fill="#1d1a14"/><path d="M20 44q8 6 16 0" fill="none" stroke="#e4572e" stroke-width="4" stroke-linecap="round"/></svg>
+<span class="wordmark">Copy<em>Paste</em> Chat</span>
 </a>
-<span class="tagline">phone se laptop, jhatpat!</span>
+<span class="tagline">copy karo, paste karo, login nahi!</span>
 <span class="spacer"></span>
 <div class="swatches" role="group" aria-label="Pick a colour">
 <span>rang badlo →</span>
@@ -420,10 +420,10 @@ html{scroll-behavior:auto}
 <h2 id="faq-h">Sawal? <span class="hl">Jawab hazir.</span></h2>
 <p class="sub">Jo aksar log poochte hain, seedha jawab.</p>
 <div class="faq">
-<details><summary>How do I send text from my phone to my laptop?<span class="plus">+</span></summary><div class="ans">Open NoteWala, tap the big button to make a private link, scan the QR code with your phone, paste the text, then tap Copy on the laptop. No account or app is needed.</div></details>
-<details><summary>Is NoteWala private?<span class="plus">+</span></summary><div class="ans">The link works like a key: anyone who has it can read and add messages, so share it only with your own devices. Messages are encrypted on the server disk, not end-to-end encrypted. Never send passwords or payment details.</div></details>
-<details><summary>When does the link expire?<span class="plus">+</span></summary><div class="ans">A NoteWala link expires after 30 days without a new message. Every new message restarts the 30-day clock.</div></details>
-<details><summary>Do I need an account or an app?<span class="plus">+</span></summary><div class="ans">No. NoteWala runs in the browser on phone and laptop. There is no sign-up, no login and nothing to install.</div></details>
+<details><summary>How do I send text from my phone to my laptop?<span class="plus">+</span></summary><div class="ans">Open CopyPaste Chat, tap the big button to make a private link, scan the QR code with your phone, paste the text, then tap Copy on the laptop. No account or app is needed.</div></details>
+<details><summary>Is CopyPaste Chat private?<span class="plus">+</span></summary><div class="ans">The link works like a key: anyone who has it can read and add messages, so share it only with your own devices. Messages are encrypted on the server disk, not end-to-end encrypted. Never send passwords or payment details.</div></details>
+<details><summary>When does the link expire?<span class="plus">+</span></summary><div class="ans">A CopyPaste Chat link expires after 30 days without a new message. Every new message restarts the 30-day clock.</div></details>
+<details><summary>Do I need an account or an app?<span class="plus">+</span></summary><div class="ans">No. CopyPaste Chat runs in the browser on phone and laptop. There is no sign-up, no login and nothing to install.</div></details>
 </div>
 </section>
 
@@ -491,7 +491,7 @@ html{scroll-behavior:auto}
 </main>
 
 <footer><div class="wrap foot">
-<span><strong>NoteWala</strong> · phone se laptop, jhatpat.</span>
+<span><strong>CopyPaste Chat</strong> · copy karo, paste karo, login nahi.</span>
 <span class="hand">bina account, bina jhanjhat!</span>
 <span>No account · No app · Links expire after 30 quiet days</span>
 </div></footer>
@@ -604,11 +604,11 @@ function showHome(){
   if(timer)clearInterval(timer);if(countTimer)clearInterval(countTimer);
   timer=countTimer=null;code='';expiresAt=0;lastIds=null;lastMessages=[];
   $('chat').classList.add('hidden');$('landing').classList.remove('hidden');
-  $('robots-meta').content='index,follow';document.title='NoteWala — Pass a note from your phone to your laptop';
+  $('robots-meta').content='index,follow';document.title='CopyPaste Chat — Pass a note from your phone to your laptop';
 }
 function showChat(){
   hideError();$('landing').classList.add('hidden');$('chat').classList.remove('hidden');
-  $('robots-meta').content='noindex,nofollow';document.title='Your NoteWala room';
+  $('robots-meta').content='noindex,nofollow';document.title='Your CopyPaste Chat room';
   window.scrollTo({top:0});
 }
 async function openRoom(value){
@@ -621,7 +621,7 @@ async function openRoom(value){
   drawQR(link);
   showChat();setStatus('','Connecting…');
   history.pushState({},'', '/c/'+code);
-  localStorage.setItem('notewalaLastRoom',code);
+  localStorage.setItem('copypastechatLastRoom',code);
   await refresh(false);
   if(timer)clearInterval(timer);
   timer=setInterval(()=>{if(!document.hidden&&code)refresh(true)},3000);
@@ -655,7 +655,7 @@ $('composer').addEventListener('submit',async e=>{
   const box=$('message-text'),text=box.value;
   if(!text.trim()||!code)return;
   const sender=$('sender').value.trim()||'Me';
-  localStorage.setItem('notewalaSender',sender);
+  localStorage.setItem('copypastechatSender',sender);
   $('send').disabled=true;$('chat-note').textContent='Sending…';
   try{
     await api('/api/rooms/'+code+'/messages',{method:'POST',body:JSON.stringify({sender,text})});
@@ -673,7 +673,7 @@ $('copy-link').addEventListener('click',()=>copyText(location.origin+'/c/'+code,
 $('copy-code').addEventListener('click',()=>copyText(code,'Code copied'));
 $('share-btn').addEventListener('click',async()=>{
   const url=location.origin+'/c/'+code;
-  if(navigator.share){try{await navigator.share({title:'NoteWala room',text:'Open my NoteWala room:',url})}catch(e){}}
+  if(navigator.share){try{await navigator.share({title:'CopyPaste Chat room',text:'Open my CopyPaste Chat room:',url})}catch(e){}}
   else copyText(url,'Link copied. Open it on your other device.');
 });
 $('copy-last').addEventListener('click',()=>{
@@ -681,7 +681,7 @@ $('copy-last').addEventListener('click',()=>{
   copyText(lastMessages[lastMessages.length-1].text,'Last message copied');
 });
 $('leave').addEventListener('click',()=>{
-  localStorage.removeItem('notewalaLastRoom');
+  localStorage.removeItem('copypastechatLastRoom');
   history.pushState({},'','/');showHome();
   toast('Left the room on this device. The link still works until it expires.');
 });
@@ -692,7 +692,7 @@ window.addEventListener('popstate',()=>{
   const m=location.pathname.match(/^\/c\/([A-Z0-9-]+)$/i);
   if(m)openRoom(m[1]);else showHome();
 });
-$('sender').value=localStorage.getItem('notewalaSender')||localStorage.getItem('pocketRelaySender')||'';
+$('sender').value=localStorage.getItem('copypastechatSender')||localStorage.getItem('pocketRelaySender')||'';
 const initial=location.pathname.match(/^\/c\/([A-Z0-9-]+)$/i);
 if(initial)openRoom(initial[1]);
 })();
@@ -709,10 +709,10 @@ var phrases=['phone se laptop <b>jhatpat</b>','no account','scan karo, <b>copy</
 var track=document.getElementById('mq-track');
 if(track){var html=phrases.map(function(p){return '<span>'+p+' ✦</span>'}).join('');track.innerHTML=html+html}
 /* accent switcher */
-var saved=null;try{saved=localStorage.getItem('notewalaAccent')}catch(e){}
+var saved=null;try{saved=localStorage.getItem('copypastechatAccent')}catch(e){}
 function setAccent(c){document.documentElement.style.setProperty('--accent',c);
 document.querySelectorAll('.swatch').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.accent===c?'true':'false')});
-try{localStorage.setItem('notewalaAccent',c)}catch(e){}}
+try{localStorage.setItem('copypastechatAccent',c)}catch(e){}}
 document.querySelectorAll('.swatch').forEach(function(b){b.addEventListener('click',function(){setAccent(b.dataset.accent)})});
 if(saved)setAccent(saved);
 /* scene tilt */

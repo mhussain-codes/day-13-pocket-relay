@@ -3,4 +3,4 @@ Allow: /
 Disallow: /c/
 Disallow: /api/
 
-Sitemap: https://notewala.vercel.app/sitemap.xml
+Sitemap: https://copypastechat.vercel.app/sitemap.xml
