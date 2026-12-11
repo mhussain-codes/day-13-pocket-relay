@@ -6,6 +6,7 @@
 <meta id="robots-meta" name="robots" content="index,follow">
 <title>CopyPaste Chat — Copy karo, paste karo, login nahi. Send text &amp; links, no account</title>
 <meta name="description" content="CopyPaste Chat passes text and links between your phone and laptop with one private temporary link. Scan the QR, paste the note, tap Copy on the other side. No account, no app, no login.">
+<meta name="google-site-verification" content="Qx10iusfes-wn9uG9yMS4ncPEre-JKyOXDIdbpYFdL4">
 <link rel="canonical" href="https://copypastechat.vercel.app/">
 <meta name="theme-color" content="#fff6e5">
 <meta property="og:type" content="website">
@@ -13,7 +14,11 @@
 <meta property="og:title" content="CopyPaste Chat — Copy karo, paste karo, login nahi">
 <meta property="og:description" content="One private link. Scan, paste, copy. Text and links between phone and laptop, no account and no app.">
 <meta property="og:url" content="https://copypastechat.vercel.app/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://copypastechat.vercel.app/og.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://copypastechat.vercel.app/og.svg">
 <meta name="twitter:title" content="CopyPaste Chat — Copy karo, paste karo, login nahi">
 <meta name="twitter:description" content="One private link. Scan, paste, copy. No account, no app.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='8' width='44' height='48' rx='6' fill='%23fffdf4' stroke='%231d1a14' stroke-width='4'/%3E%3Cpath d='M50 8v14H36z' fill='%23ffb703' stroke='%231d1a14' stroke-width='4'/%3E%3Ccircle cx='24' cy='34' r='3.4' fill='%231d1a14'/%3E%3Ccircle cx='38' cy='34' r='3.4' fill='%231d1a14'/%3E%3Cpath d='M22 44q9 7 18 0' fill='none' stroke='%23e4572e' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
@@ -22,12 +27,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Grotesk:wght@400;500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebApplication","name":"CopyPaste Chat","url":"https://copypastechat.vercel.app/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Send text and links between a phone and a laptop with one private temporary link. No account, no app, no login."},
+{"@type":"WebApplication","name":"CopyPaste Chat","url":"https://copypastechat.vercel.app/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":["en","ur"],"featureList":["Private temporary chat link","QR code pairing","Copy link and copy code","Copy any message in one tap","No account or login","30-day expiry"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Send text and links between a phone and a laptop with one private temporary link. No account, no app, no login."},
 {"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"How do I send text from my phone to my laptop?","acceptedAnswer":{"@type":"Answer","text":"Open CopyPaste Chat, tap the big button to make a private link, scan the QR code with your phone, paste the text, then tap Copy on the laptop. No account or app is needed."}},
-{"@type":"Question","name":"Is CopyPaste Chat private?","acceptedAnswer":{"@type":"Answer","text":"The link works like a key: anyone who has it can read and add messages, so share it only with your own devices. Messages are encrypted on the server disk, not end-to-end encrypted. Never send passwords or payment details."}},
-{"@type":"Question","name":"When does the link expire?","acceptedAnswer":{"@type":"Answer","text":"A CopyPaste Chat link expires after 30 days without a new message. Every new message restarts the 30-day clock."}},
-{"@type":"Question","name":"Do I need an account or an app?","acceptedAnswer":{"@type":"Answer","text":"No. CopyPaste Chat runs in the browser on phone and laptop. There is no sign-up, no login and nothing to install."}}
+{"@type":"Question","name":"How do I send text from my phone to my laptop?","acceptedAnswer":{"@type":"Answer","text":"Open CopyPaste Chat on your laptop and tap the big button to make a private link. Scan the QR code with your phone, or open the same link there. Paste your text or link on the phone, then tap Copy beside the message on the laptop. No account, app or login is needed."}},
+{"@type":"Question","name":"Is CopyPaste Chat private?","acceptedAnswer":{"@type":"Answer","text":"The link works like a key: anyone who has it can read and add messages, so share it only with your own devices and never post it publicly. Messages are encrypted on the server disk, but this is not end-to-end encryption. Never send passwords, bank details or payment information through CopyPaste Chat."}},
+{"@type":"Question","name":"When does the link expire?","acceptedAnswer":{"@type":"Answer","text":"A CopyPaste Chat link expires after 30 days without a new message, and the room is then removed. Every new message restarts the 30-day clock, so a link you keep using stays alive. If a link has expired, simply make a new one; it takes one tap and needs no account."}},
+{"@type":"Question","name":"Do I need an account or an app?","acceptedAnswer":{"@type":"Answer","text":"No account and no app are needed. CopyPaste Chat runs in the browser on your phone and laptop, with no sign-up, no login, no phone number and nothing to install. Make a link, scan the QR code, paste your text, and copy it on the other device. That is the whole process."}}
 ]}]}
 </script>
 <style>
@@ -420,10 +425,10 @@ html{scroll-behavior:auto}
 <h2 id="faq-h">Sawal? <span class="hl">Jawab hazir.</span></h2>
 <p class="sub">Jo aksar log poochte hain, seedha jawab.</p>
 <div class="faq">
-<details><summary>How do I send text from my phone to my laptop?<span class="plus">+</span></summary><div class="ans">Open CopyPaste Chat, tap the big button to make a private link, scan the QR code with your phone, paste the text, then tap Copy on the laptop. No account or app is needed.</div></details>
-<details><summary>Is CopyPaste Chat private?<span class="plus">+</span></summary><div class="ans">The link works like a key: anyone who has it can read and add messages, so share it only with your own devices. Messages are encrypted on the server disk, not end-to-end encrypted. Never send passwords or payment details.</div></details>
-<details><summary>When does the link expire?<span class="plus">+</span></summary><div class="ans">A CopyPaste Chat link expires after 30 days without a new message. Every new message restarts the 30-day clock.</div></details>
-<details><summary>Do I need an account or an app?<span class="plus">+</span></summary><div class="ans">No. CopyPaste Chat runs in the browser on phone and laptop. There is no sign-up, no login and nothing to install.</div></details>
+<details><summary>How do I send text from my phone to my laptop?<span class="plus">+</span></summary><div class="ans">Open CopyPaste Chat on your laptop and tap the big button to make a private link. Scan the QR code with your phone, or open the same link there. Paste your text or link on the phone, then tap Copy beside the message on the laptop. No account, app or login is needed.</div></details>
+<details><summary>Is CopyPaste Chat private?<span class="plus">+</span></summary><div class="ans">The link works like a key: anyone who has it can read and add messages, so share it only with your own devices and never post it publicly. Messages are encrypted on the server disk, but this is not end-to-end encryption. Never send passwords, bank details or payment information through CopyPaste Chat.</div></details>
+<details><summary>When does the link expire?<span class="plus">+</span></summary><div class="ans">A CopyPaste Chat link expires after 30 days without a new message, and the room is then removed. Every new message restarts the 30-day clock, so a link you keep using stays alive. If a link has expired, simply make a new one; it takes one tap and needs no account.</div></details>
+<details><summary>Do I need an account or an app?<span class="plus">+</span></summary><div class="ans">No account and no app are needed. CopyPaste Chat runs in the browser on your phone and laptop, with no sign-up, no login, no phone number and nothing to install. Make a link, scan the QR code, paste your text, and copy it on the other device. That is the whole process.</div></details>
 </div>
 </section>
 
