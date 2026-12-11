@@ -1,0 +1,14 @@
+# ClipBeam
+
+> ClipBeam sends text and links between a phone and a laptop with one private temporary link. No account, no app, no login.
+
+## How it works
+- Open https://pocket-relay-steel.vercel.app/ and tap "Create my link".
+- Scan the QR code with a phone, or copy the link or 10-character code to another device.
+- Type or paste text on one device; tap Copy on the message on the other device.
+- Links expire after 30 days without a new message.
+
+## Privacy
+- The link works like a key: anyone who has it can read and add messages.
+- Messages are encrypted on the server disk, not end-to-end encrypted.
+- Never send passwords or payment details.
