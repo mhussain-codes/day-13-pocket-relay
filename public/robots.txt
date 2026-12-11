@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /c/
 Disallow: /api/
 
 Sitemap: https://pocket-relay-steel.vercel.app/sitemap.xml

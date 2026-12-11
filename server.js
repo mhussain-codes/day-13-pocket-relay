@@ -15,6 +15,27 @@ const MAX_MESSAGE_CHARS = 5000;
 const MAX_MESSAGES_PER_ROOM = 500;
 const PORT = Number(process.env.PORT || 3000);
 
+/* Rate limits per IP (in-memory; resets on restart). Stops room/message spam
+   from filling encrypted storage. Tune via env if a shared NAT hits limits. */
+const RATE_LIMITS = {
+  create: { max: Number(process.env.RATE_CREATE_PER_HOUR || 10), windowMs: 60 * 60 * 1000 },
+  message: { max: Number(process.env.RATE_MESSAGES_PER_MIN || 60), windowMs: 60 * 1000 },
+  read: { max: Number(process.env.RATE_READS_PER_MIN || 240), windowMs: 60 * 1000 }
+};
+const rateBuckets = new Map();
+function rateLimited(req, kind) {
+  const { max, windowMs } = RATE_LIMITS[kind];
+  const ip = String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || 'unknown').split(',')[0].trim();
+  const key = kind + ':' + ip;
+  const now = Date.now();
+  const hits = (rateBuckets.get(key) || []).filter(t => now - t < windowMs);
+  if (hits.length >= max) { rateBuckets.set(key, hits); return true; }
+  hits.push(now); rateBuckets.set(key, hits);
+  if (rateBuckets.size > 10000) rateBuckets.clear();
+  return false;
+}
+function tooMany(res) { return json(res, 429, { error: 'Too many requests. Please wait a little and try again.' }); }
+
 let storageKey;
 let rooms = {};
 let writeQueue = Promise.resolve();
@@ -117,6 +138,7 @@ const server = http.createServer(async (req, res) => {
   if (url.pathname.startsWith('/api/')) {
     if (req.method === 'GET' && url.pathname === '/api/health') return json(res, 200, { ok: true });
     if (req.method === 'POST' && url.pathname === '/api/rooms') {
+      if (rateLimited(req, 'create')) return tooMany(res);
       try {
         const body = await bodyJson(req);
         const label = cleanText(body.label, 48, '') || 'Private chat';
@@ -137,8 +159,9 @@ const server = http.createServer(async (req, res) => {
     const existing = rooms[code];
     if (!existing || existing.expiresAt <= Date.now()) return json(res, 404, { error: 'This chat link has expired or does not exist.' });
 
-    if (req.method === 'GET' && url.pathname === `/api/rooms/${code}`) return json(res, 200, { code, label: existing.label, createdAt: existing.createdAt, expiresAt: existing.expiresAt, messages: existing.messages });
+    if (req.method === 'GET' && url.pathname === `/api/rooms/${code}`) { if (rateLimited(req, 'read')) return tooMany(res); return json(res, 200, { code, label: existing.label, createdAt: existing.createdAt, expiresAt: existing.expiresAt, messages: existing.messages }); }
     if (req.method === 'POST' && url.pathname === `/api/rooms/${code}/messages`) {
+      if (rateLimited(req, 'message')) return tooMany(res);
       try {
         const body = await bodyJson(req);
         const text = typeof body.text === 'string' ? body.text : '';
@@ -172,4 +195,4 @@ const server = http.createServer(async (req, res) => {
   res.end('Not found');
 });
 
-initialise().then(() => server.listen(PORT, '0.0.0.0', () => console.log(`Pocket Relay listening on port ${PORT}`))).catch(error => { console.error(error); process.exitCode = 1; });
+initialise().then(() => server.listen(PORT, '0.0.0.0', () => console.log(`ClipBeam listening on port ${PORT}`))).catch(error => { console.error(error); process.exitCode = 1; });
