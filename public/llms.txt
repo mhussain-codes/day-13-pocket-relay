@@ -1,9 +1,9 @@
-# ClipBeam
+# Pocket Relay
 
-> ClipBeam sends text and links between a phone and a laptop with one private temporary link. No account, no app, no login.
+> Pocket Relay sends text and links between a phone and a laptop with one private temporary link. No account, no app, no login.
 
 ## How it works
-- Open https://pocket-relay-steel.vercel.app/ and tap "Create my link".
+- Open https://pocket-relay-steel.vercel.app/ and tap "Make my link".
 - Scan the QR code with a phone, or copy the link or 10-character code to another device.
 - Type or paste text on one device; tap Copy on the message on the other device.
 - Links expire after 30 days without a new message.
