@@ -3,4 +3,4 @@ Allow: /
 Disallow: /c/
 Disallow: /api/
 
-Sitemap: https://pocket-relay-steel.vercel.app/sitemap.xml
+Sitemap: https://notewala.vercel.app/sitemap.xml
