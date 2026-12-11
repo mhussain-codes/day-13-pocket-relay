@@ -1,9 +1,9 @@
-# Pocket Relay
+# CopyPaste Chat
 
-> Pocket Relay sends text and links between a phone and a laptop with one private temporary link. No account, no app, no login.
+> CopyPaste Chat sends text and links between a phone and a laptop with one private temporary link. No account, no app, no login. Phone se laptop, jhatpat.
 
 ## How it works
-- Open https://pocket-relay-steel.vercel.app/ and tap "Make my link".
+- Open https://copypastechat.vercel.app/ and tap "Mera link banao".
 - Scan the QR code with a phone, or copy the link or 10-character code to another device.
 - Type or paste text on one device; tap Copy on the message on the other device.
 - Links expire after 30 days without a new message.
