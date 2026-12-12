@@ -518,8 +518,10 @@ async function api(url,options={}){
   const ctrl=new AbortController();const kill=setTimeout(()=>ctrl.abort(),60000);
   try{
     const res=await fetch(url,{...options,signal:ctrl.signal,cache:'no-store',headers:{'Content-Type':'application/json',...(options.headers||{})}});
-    const data=await res.json().catch(()=>({error:'The server sent an unreadable response.'}));
-    if(!res.ok)throw new Error(data.error||'The request failed. Please try again.');
+    const raw=await res.text().catch(()=>'');
+    let data=null;try{data=raw?JSON.parse(raw):null}catch(e){}
+    if(!res.ok)throw new Error((data&&data.error)||'Server is waking up. Please try again in a few seconds.');
+    if(!data)return{__unreadable:true};
     return data;
   }catch(err){
     if(err.name==='AbortError')throw new Error('That took too long. Check your connection and try again.');
@@ -593,6 +595,7 @@ async function refresh(silent){
   if(!code)return;
   try{
     const room=await api('/api/rooms/'+code);
+    if(room.__unreadable)throw new Error('Server is waking up, retrying…');
     failures=0;setStatus('on','Connected · updates every few seconds');
     $('chat-title').textContent=room.label||'Private room';
     expiresAt=room.expiresAt;tickExpiry();
@@ -602,6 +605,7 @@ async function refresh(silent){
   }catch(err){
     failures++;
     setStatus('off',failures>1?'Reconnecting… check your connection':'Connection hiccup, retrying…');
+    if(code)setTimeout(()=>{if(code&&!document.hidden)refresh(true)},1800);
     if(!silent){showError(err.message);showHome()}
   }
 }
@@ -640,6 +644,7 @@ $('create').addEventListener('click',async()=>{
   $('create-hint').textContent='Waking the server and making your private room. This can take a few seconds the first time.';
   try{
     const room=await api('/api/rooms',{method:'POST',body:JSON.stringify({label:$('new-label').value})});
+    if(room.__unreadable||!room.code)throw new Error('Server is waking up. Please tap create again in a few seconds.');
     $('new-label').value='';
     await openRoom(room.code);
     toast('Done. Scan the code with your phone, or copy the link.');
@@ -663,10 +668,15 @@ $('composer').addEventListener('submit',async e=>{
   localStorage.setItem('copypastechatSender',sender);
   $('send').disabled=true;$('chat-note').textContent='Sending…';
   try{
-    await api('/api/rooms/'+code+'/messages',{method:'POST',body:JSON.stringify({sender,text})});
-    box.value='';box.style.height='auto';$('chat-note').textContent='';
+    const sent=await api('/api/rooms/'+code+'/messages',{method:'POST',body:JSON.stringify({sender,text})});
+    box.value='';box.style.height='auto';$('chat-note').textContent=sent.__unreadable?'Bhej diya, confirm kar raha hoon…':'';
     await refresh(true);
-  }catch(err){$('chat-note').textContent=err.message}
+    if(sent.__unreadable)$('chat-note').textContent=lastMessages.some(m=>m.text===text&&m.sender===sender)?'Bhej diya ✓':'Message gaya lagta hai, list refresh ho rahi hai…';
+  }catch(err){
+    await refresh(true);
+    if(lastMessages.some(m=>m.text===text&&m.sender===sender)){box.value='';box.style.height='auto';$('chat-note').textContent='Bhej diya ✓'}
+    else $('chat-note').textContent='Nahi gaya, dobara Bhej do dabao. Text yahin mehfooz hai.';
+  }
   finally{$('send').disabled=false;box.focus()}
 });
 const msgBox=$('message-text');
