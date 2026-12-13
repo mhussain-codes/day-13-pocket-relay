@@ -1,6 +1,8 @@
-# Pocket Relay — Day 13
+# CopyPaste Chat
 
-Write a message on your phone, then open the same short chat link on a laptop to find it saved there. Pocket Relay creates a separate link for each person or topic, so no messaging app is needed on the computer.
+Live: https://copypastechat.vercel.app/ — send text and links between a phone and a laptop with one private temporary link. No account, no app, no login. Made by Hussain Web Solutions.
+
+Write a message on your phone, then open the same short chat link on a laptop to find it saved there. CopyPaste Chat creates a separate link for each person or topic, so no messaging app is needed on the computer.
 
 ## How it works
 
@@ -25,7 +27,7 @@ Open `http://localhost:3000`. The app stores encrypted room data in `data/`; kee
 
 This app needs a Node.js host and persistent storage; GitHub Pages alone cannot save messages between devices. On a Node.js hosting plan, connect this repository, select Node.js 20+, and set the start command to `npm start` (or entry file `server.js`). Make sure the application can write its data directory and that HTTPS is enabled before sharing links.
 
-The live app is available at [pocket-relay-steel.vercel.app](https://pocket-relay-steel.vercel.app/). Vercel provides the shorter public address and forwards requests to the Hostinger Node.js server; Hostinger keeps the persistent encrypted chat storage. The Vercel rewrite target is configured in `vercel.json`, so update it if the Hostinger app address ever changes.
+The live app is available at [copypastechat.vercel.app](https://copypastechat.vercel.app/). Vercel provides the shorter public address and forwards requests to the Hostinger Node.js server; Hostinger keeps the persistent encrypted chat storage. The Vercel rewrite target is configured in `vercel.json`, so update it if the Hostinger app address ever changes.
 
 On Hostinger, use hPanel's Node.js application deployment for your domain or subdomain. Keep the encrypted `data/` directory persistent across app restarts and deployments. The app listens on the `PORT` environment variable supplied by the host.
 

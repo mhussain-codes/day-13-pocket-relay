@@ -2,13 +2,23 @@
 
 > CopyPaste Chat sends text and links between a phone and a laptop with one private temporary link. No account, no app, no login. Phone se laptop, jhatpat.
 
+- Canonical site: https://copypastechat.vercel.app/
+- Maker: Hussain Web Solutions (https://hussain-web-solutions.vercel.app/)
+- Price: free. Works in any modern phone or laptop browser; nothing to install.
+- Languages: English and Roman Urdu.
+
 ## How it works
 - Open https://copypastechat.vercel.app/ and tap "Mera link banao".
 - Scan the QR code with a phone, or copy the link or 10-character code to another device.
 - Type or paste text on one device; tap Copy on the message on the other device.
-- Links expire after 30 days without a new message.
+- Links expire after 30 days without a new message; each new message restarts the 30-day clock.
+
+## Direct answers
+- How do I send text from my phone to my laptop? Make a private link on CopyPaste Chat, scan its QR code with the phone, paste the text there, then tap Copy beside the message on the laptop. No account, app or login is needed.
+- Do I need an account or an app? No. It runs in the browser with no sign-up, no login and no phone number.
+- When does the link expire? After 30 days without a new message, and the room is then removed.
 
 ## Privacy
-- The link works like a key: anyone who has it can read and add messages.
+- The link works like a key: anyone who has it can read and add messages, so share it only with your own devices.
 - Messages are encrypted on the server disk, not end-to-end encrypted.
 - Never send passwords or payment details.
