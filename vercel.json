@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "",
+  "buildCommand": "base64 -d og.png.b64 > public/og.png",
   "outputDirectory": "public",
   "framework": null,
   "rewrites": [
