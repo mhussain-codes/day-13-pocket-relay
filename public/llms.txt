@@ -15,6 +15,9 @@
 - Type or paste text on one device; tap Copy on the message on the other device.
 - Links expire after 30 days without a new message; each new message restarts the 30-day clock.
 
+## Guide
+- How to copy text from phone to laptop (no login): https://copypastechat.vercel.app/how-to-copy-text-from-phone-to-laptop.html - 4 steps (make a private link, scan the QR, paste on one device, tap Copy on the other), comparison with WhatsApp, email, Apple Universal Clipboard and Microsoft Phone Link, and troubleshooting.
+
 ## Direct answers
 - How do I send text from my phone to my laptop? Make a private link on CopyPaste Chat, scan its QR code with the phone, paste the text there, then tap Copy beside the message on the laptop. No account, app or login is needed.
 - Can I send a link from my laptop to my phone? Yes. CopyPaste Chat works both ways: make the private link on either device, open it on the other, and paste the link or text there. It appears on the first device, where you can tap Copy beside the message. No account, app or login is needed on either side.
