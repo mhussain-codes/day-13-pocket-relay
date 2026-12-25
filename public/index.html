@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta id="robots-meta" name="robots" content="index,follow">
 <title>CopyPaste Chat | Send Text Phone to Laptop, No Login</title>
-<meta name="description" content="CopyPaste Chat passes text and links between your phone and laptop with one private temporary link. Scan the QR, paste the note, tap Copy on the other side. No account, no app, no login.">
+<meta name="description" content="Send text and links between phone and laptop with one private temporary link. Scan the QR, paste, tap Copy. No account, no app, no login.">
 <meta name="google-site-verification" content="Qx10iusfes-wn9uG9yMS4ncPEre-JKyOXDIdbpYFdL4">
 <link rel="canonical" href="https://copypastechat.vercel.app/">
 <meta name="theme-color" content="#fff6e5">
@@ -17,17 +17,23 @@
 <meta property="og:image" content="https://copypastechat.vercel.app/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CopyPaste Chat - copy on your phone, paste on your laptop, no login">
+<meta property="og:locale" content="en_PK">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://copypastechat.vercel.app/og.png">
 <meta name="twitter:title" content="CopyPaste Chat — Copy karo, paste karo, login nahi">
 <meta name="twitter:description" content="One private link. Scan, paste, copy. No account, no app.">
+<meta name="twitter:image:alt" content="CopyPaste Chat - copy on your phone, paste on your laptop, no login">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='8' width='44' height='48' rx='6' fill='%23fffdf4' stroke='%231d1a14' stroke-width='4'/%3E%3Cpath d='M50 8v14H36z' fill='%23ffb703' stroke='%231d1a14' stroke-width='4'/%3E%3Ccircle cx='24' cy='34' r='3.4' fill='%231d1a14'/%3E%3Ccircle cx='38' cy='34' r='3.4' fill='%231d1a14'/%3E%3Cpath d='M22 44q9 7 18 0' fill='none' stroke='%23e4572e' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Grotesk:wght@400;500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebApplication","name":"CopyPaste Chat","url":"https://copypastechat.vercel.app/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":["en","ur"],"featureList":["Private temporary chat link","QR code pairing","Copy link and copy code","Copy any message in one tap","No account or login","30-day expiry"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Send text and links between a phone and a laptop with one private temporary link. No account, no app, no login.","publisher":{"@type":"Organization","name":"Hussain Web Solutions","url":"https://hussain-web-solutions.vercel.app/"}},
+{"@type":"WebSite","@id":"https://copypastechat.vercel.app/#website","name":"CopyPaste Chat","url":"https://copypastechat.vercel.app/","inLanguage":["en","ur"],"publisher":{"@id":"https://hussain-web-solutions.vercel.app/#organization"}},
+{"@type":"Organization","@id":"https://hussain-web-solutions.vercel.app/#organization","name":"Hussain Web Solutions","url":"https://hussain-web-solutions.vercel.app/","sameAs":["https://github.com/mhussain-codes","https://www.instagram.com/hussainxwebsolutions/","https://www.linkedin.com/in/m-hussain-masood/"]},
+{"@type":"WebApplication","@id":"https://copypastechat.vercel.app/#app","name":"CopyPaste Chat","image":"https://copypastechat.vercel.app/og.png","sameAs":["https://github.com/mhussain-codes/day-13-pocket-relay"],"url":"https://copypastechat.vercel.app/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":["en","ur"],"featureList":["Private temporary chat link","QR code pairing","Copy link and copy code","Copy any message in one tap","No account or login","30-day expiry"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Send text and links between a phone and a laptop with one private temporary link. No account, no app, no login.","publisher":{"@id":"https://hussain-web-solutions.vercel.app/#organization"}},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"How do I send text from my phone to my laptop?","acceptedAnswer":{"@type":"Answer","text":"Open CopyPaste Chat on your laptop and tap the big button to make a private link. Scan the QR code with your phone, or open the same link there. Paste your text or link on the phone, then tap Copy beside the message on the laptop. No account, app or login is needed."}},
 {"@type":"Question","name":"Is CopyPaste Chat private?","acceptedAnswer":{"@type":"Answer","text":"The link works like a key: anyone who has it can read and add messages, so share it only with your own devices and never post it publicly. Messages are encrypted on the server disk, but this is not end-to-end encryption. Never send passwords, bank details or payment information through CopyPaste Chat."}},
@@ -391,7 +397,7 @@ html{scroll-behavior:auto}
 <div class="marquee" aria-hidden="true"><div class="track" id="mq-track"></div></div>
 
 <div class="wrap">
-<section class="block reveal" aria-labelledby="how-h">
+<section class="block reveal" id="how-it-works" aria-labelledby="how-h">
 <h2 id="how-h">Teen step. <span class="hl">Bas teen.</span></h2>
 <p class="sub">Koi sign-up nahi, koi app nahi, koi "pehle email verify karo" nahi. Link banao, dusri screen par kholo, note idhar udhar.</p>
 <div class="tickets">
@@ -426,7 +432,7 @@ html{scroll-behavior:auto}
 </div>
 </section>
 
-<section class="block reveal" aria-labelledby="faq-h">
+<section class="block reveal" id="faq" aria-labelledby="faq-h">
 <h2 id="faq-h">Sawal? <span class="hl">Jawab hazir.</span></h2>
 <p class="sub">Jo aksar log poochte hain, seedha jawab.</p>
 <div class="faq">
@@ -509,6 +515,7 @@ html{scroll-behavior:auto}
 <span><strong>CopyPaste Chat</strong> · copy karo, paste karo, login nahi.</span>
 <span class="hand">bina account, bina jhanjhat!</span>
 <span>No account · No app · Links expire after 30 quiet days</span>
+<span><a href="#how-it-works">How it works</a> · <a href="#faq">FAQ</a> · Made by <a href="https://hussain-web-solutions.vercel.app/" rel="author">Hussain Web Solutions</a></span>
 </div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 

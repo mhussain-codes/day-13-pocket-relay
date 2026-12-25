@@ -1,5 +1,7 @@
 # CopyPaste Chat
 
+[![Live demo](https://img.shields.io/badge/Live%20demo-copypastechat.vercel.app-0f766e?style=for-the-badge)](https://copypastechat.vercel.app/) [![Made by Hussain Web Solutions](https://img.shields.io/badge/Made%20by-Hussain%20Web%20Solutions-111827?style=for-the-badge)](https://hussain-web-solutions.vercel.app/)
+
 Live: https://copypastechat.vercel.app/ — send text and links between a phone and a laptop with one private temporary link. No account, no app, no login. Made by Hussain Web Solutions.
 
 Write a message on your phone, then open the same short chat link on a laptop to find it saved there. CopyPaste Chat creates a separate link for each person or topic, so no messaging app is needed on the computer.

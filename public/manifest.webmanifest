@@ -1,0 +1,19 @@
+{
+  "name": "CopyPaste Chat",
+  "short_name": "CopyPaste",
+  "description": "Send text and links between phone and laptop with one private temporary link. No account, no app, no login.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fff6e5",
+  "theme_color": "#fff6e5",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
