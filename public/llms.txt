@@ -18,6 +18,10 @@
 - Can I send a link from my laptop to my phone? Yes. CopyPaste Chat works both ways: make the private link on either device, open it on the other, and paste the link or text there. It appears on the first device, where you can tap Copy beside the message. No account, app or login is needed on either side.
 - Phone se laptop text kaise bhejun, bina login? CopyPaste Chat par link banao, phone se QR scan karo ya link dusri device par kholo, text paste karo, phir dusri taraf Copy dabao. Koi account, app ya login nahi chahiye.
 - Is CopyPaste Chat an online clipboard? Yes. CopyPaste Chat works like an online clipboard between your own devices: paste text or a link on your phone, open your private link on your laptop, and tap Copy there. It also works from laptop to phone, with no account, app or login on either side.
+- Do both devices need to be on the same Wi-Fi? No. CopyPaste Chat works over the internet, so your phone can be on mobile data while your laptop is on Wi-Fi, or the other way round. Both devices only need a browser and the same private link; no account, app or login is needed.
+
+- Does CopyPaste Chat work on iPhone, Android, Windows and Mac? Yes. CopyPaste Chat runs in any modern browser, so it works between iPhone, Android, Windows and Mac in any combination. There is nothing to install on either device: make a private link on one, open it on the other, paste your text and tap Copy.
+
 - Is CopyPaste Chat free? Yes, CopyPaste Chat is free to use. There is no sign-up, no card and no paid plan: open the site, make a private link, scan the QR code with the other device, and copy your text across. Each link stays alive for 30 days after its latest message.
 - Do I need an account or an app? No. It runs in the browser with no sign-up, no login and no phone number.
 - When does the link expire? After 30 days without a new message, and the room is then removed.
