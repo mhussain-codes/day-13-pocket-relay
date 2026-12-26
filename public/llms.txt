@@ -18,6 +18,9 @@
 ## Guide
 - How to copy text from phone to laptop (no login): https://copypastechat.vercel.app/how-to-copy-text-from-phone-to-laptop.html - 4 steps (make a private link, scan the QR, paste on one device, tap Copy on the other), comparison with WhatsApp, email, Apple Universal Clipboard and Microsoft Phone Link, and troubleshooting.
 
+## Online clipboard
+- Online clipboard (copy on one device, paste on another, no login): https://copypastechat.vercel.app/online-clipboard.html - what an online clipboard is, how CopyPaste Chat works as one, what people move with it, and honest limits (text and links only, 4,000 characters per message, no files or photos, link lasts 30 days after the latest message).
+
 ## Direct answers
 - How do I send text from my phone to my laptop? Make a private link on CopyPaste Chat, scan its QR code with the phone, paste the text there, then tap Copy beside the message on the laptop. No account, app or login is needed.
 - Can I send a link from my laptop to my phone? Yes. CopyPaste Chat works both ways: make the private link on either device, open it on the other, and paste the link or text there. It appears on the first device, where you can tap Copy beside the message. No account, app or login is needed on either side.
@@ -34,3 +37,5 @@
 - The link works like a key: anyone who has it can read and add messages, so share it only with your own devices.
 - Messages are encrypted on the server disk, not end-to-end encrypted.
 - Never send passwords or payment details.
+- What is an online clipboard? A web page that holds text you paste on one device so you can copy it on another. CopyPaste Chat does this with one private link and a QR code, no account, app or login.
+- Can I send files or photos with CopyPaste Chat? No. It is for text and links only, up to 4,000 characters per message. Send the link to a file instead.
