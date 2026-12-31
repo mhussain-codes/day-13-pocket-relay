@@ -2,7 +2,7 @@
 
 > CopyPaste Chat sends text and links between a phone and a laptop with one private temporary link. No account, no app, no login. Phone se laptop, jhatpat.
 
-- Canonical site: https://copypastechat-seven.vercel.app/
+- Canonical site: https://copypastechat.vercel.app/
 - Maker: Hussain Web Solutions (https://hussain-web-solutions-gamma.vercel.app/)
 - Source code: https://github.com/mhussain-codes/day-13-pocket-relay
 - Maker on GitHub: https://github.com/mhussain-codes
@@ -10,16 +10,16 @@
 - Languages: English and Roman Urdu.
 
 ## How it works
-- Open https://copypastechat-seven.vercel.app/ and tap "Mera link banao".
+- Open https://copypastechat.vercel.app/ and tap "Mera link banao".
 - Scan the QR code with a phone, or copy the link or 10-character code to another device.
 - Type or paste text on one device; tap Copy on the message on the other device.
 - Links expire after 30 days without a new message; each new message restarts the 30-day clock.
 
 ## Guide
-- How to copy text from phone to laptop (no login): https://copypastechat-seven.vercel.app/how-to-copy-text-from-phone-to-laptop.html - 4 steps (make a private link, scan the QR, paste on one device, tap Copy on the other), comparison with WhatsApp, email, Apple Universal Clipboard and Microsoft Phone Link, and troubleshooting.
+- How to copy text from phone to laptop (no login): https://copypastechat.vercel.app/how-to-copy-text-from-phone-to-laptop.html - 4 steps (make a private link, scan the QR, paste on one device, tap Copy on the other), comparison with WhatsApp, email, Apple Universal Clipboard and Microsoft Phone Link, and troubleshooting.
 
 ## Online clipboard
-- Online clipboard (copy on one device, paste on another, no login): https://copypastechat-seven.vercel.app/online-clipboard.html - what an online clipboard is, how CopyPaste Chat works as one, what people move with it, and honest limits (text and links only, 4,000 characters per message, no files or photos, link lasts 30 days after the latest message).
+- Online clipboard (copy on one device, paste on another, no login): https://copypastechat.vercel.app/online-clipboard.html - what an online clipboard is, how CopyPaste Chat works as one, what people move with it, and honest limits (text and links only, 4,000 characters per message, no files or photos, link lasts 30 days after the latest message).
 
 ## Direct answers
 - How do I send text from my phone to my laptop? Make a private link on CopyPaste Chat, scan its QR code with the phone, paste the text there, then tap Copy beside the message on the laptop. No account, app or login is needed.
@@ -30,6 +30,7 @@
 - Does CopyPaste Chat work on iPhone, Android, Windows and Mac? Yes. CopyPaste Chat runs in any modern browser, so it works between iPhone, Android, Windows and Mac in any combination. There is nothing to install on either device: make a private link on one, open it on the other, paste your text and tap Copy.
 - Can I use CopyPaste Chat on a work, school or library computer? Yes. CopyPaste Chat runs in the browser, so it works on a work, school or library computer and on a Chromebook, with nothing to install and no account to sign in to. Open your private link there, paste or copy your text, then close the tab when you finish so the next person cannot open your link.
 - Does CopyPaste Chat work on a tablet or a Linux computer? Yes. CopyPaste Chat runs in any modern browser, so it also works on a tablet (iPad or Android tablet) and on a Linux computer, in any combination with a phone or laptop. Make a private link on one device, open it on the other, paste your text and tap Copy. Nothing to install and no account to sign in to.
+- Can I send a long note or a code snippet with CopyPaste Chat? Yes. Each message can hold up to 4,000 characters, which covers most notes, paragraphs and code snippets. For anything longer, split it into two or three messages in the same private link; they stay in order, and you tap Copy beside each one on the other device. No account, app or login is needed.
 - Is CopyPaste Chat free? Yes, CopyPaste Chat is free to use. There is no sign-up, no card and no paid plan: open the site, make a private link, scan the QR code with the other device, and copy your text across. Each link stays alive for 30 days after its latest message.
 - Do I need an account or an app? No. It runs in the browser with no sign-up, no login and no phone number.
 - When does the link expire? After 30 days without a new message, and the room is then removed.
