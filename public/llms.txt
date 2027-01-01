@@ -3,7 +3,7 @@
 > CopyPaste Chat sends text and links between a phone and a laptop with one private temporary link. No account, no app, no login. Phone se laptop, jhatpat.
 
 - Canonical site: https://copypastechat.vercel.app/
-- Maker: Hussain Web Solutions (https://hussain-web-solutions-gamma.vercel.app/)
+- Maker: Hussain Web Solutions (https://hussain-web-solutions.vercel.app/)
 - Source code: https://github.com/mhussain-codes/day-13-pocket-relay
 - Maker on GitHub: https://github.com/mhussain-codes
 - Price: free. Works in any modern phone or laptop browser; nothing to install.
@@ -31,6 +31,7 @@
 - Can I use CopyPaste Chat on a work, school or library computer? Yes. CopyPaste Chat runs in the browser, so it works on a work, school or library computer and on a Chromebook, with nothing to install and no account to sign in to. Open your private link there, paste or copy your text, then close the tab when you finish so the next person cannot open your link.
 - Does CopyPaste Chat work on a tablet or a Linux computer? Yes. CopyPaste Chat runs in any modern browser, so it also works on a tablet (iPad or Android tablet) and on a Linux computer, in any combination with a phone or laptop. Make a private link on one device, open it on the other, paste your text and tap Copy. Nothing to install and no account to sign in to.
 - Can I send a long note or a code snippet with CopyPaste Chat? Yes. Each message can hold up to 4,000 characters, which covers most notes, paragraphs and code snippets. For anything longer, split it into two or three messages in the same private link; they stay in order, and you tap Copy beside each one on the other device. No account, app or login is needed.
+- What if the QR code does not scan? You do not need the QR code. Copy the private link and open it on the other device, or type the 10-character code there instead. The QR code is only a shortcut to the same link, so text and links still move both ways with no account, app or login.
 - Is CopyPaste Chat free? Yes, CopyPaste Chat is free to use. There is no sign-up, no card and no paid plan: open the site, make a private link, scan the QR code with the other device, and copy your text across. Each link stays alive for 30 days after its latest message.
 - Do I need an account or an app? No. It runs in the browser with no sign-up, no login and no phone number.
 - When does the link expire? After 30 days without a new message, and the room is then removed.
